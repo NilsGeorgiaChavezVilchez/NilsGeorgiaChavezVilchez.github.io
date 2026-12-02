@@ -1,0 +1,13 @@
+RESUMEN DE RESULTADOS CLAVE (generado por 04_analisis.py, versión 3)
+
+Muestra: 1489 observaciones, 17 empresas; regresión base: 1457.
+Shapley Margen neto: 89.48 % de Var(ΔROE) [IC95 bloques de empresa 73.95; 107.21] [IC95 bloques de 5 trimestres 75.72; 99.87]
+Shapley Rotación: 5.25 % de Var(ΔROE) [IC95 bloques de empresa -4.85; 13.96] [IC95 bloques de 5 trimestres -3.77; 16.13]
+Shapley Multiplicador: 5.27 % de Var(ΔROE) [IC95 bloques de empresa -4.78; 13.59] [IC95 bloques de 5 trimestres 0.63; 11.63]
+H1: estimación -0.4463, p = 0.8079, No se rechaza H0
+H2: estimación 7.5561, p = 0.0, Se rechaza H0
+H3 (frente a rotación): estimación 84.232, p = 0.0005, Se rechaza H0
+H3 (frente a multiplicador): estimación 84.2173, p = 0.0005, Se rechaza H0
+H3 (conjunta): estimación nan, p = 0.0005, Se rechaza H0
+H4: estimación -0.0093, p = 0.0001, Se rechaza H0
+Monte Carlo validado: False
