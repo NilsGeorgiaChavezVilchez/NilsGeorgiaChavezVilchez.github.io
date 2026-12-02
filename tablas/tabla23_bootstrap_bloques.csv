@@ -1,0 +1,5 @@
+,Coeficiente,EE Driscoll-Kraay,EE bootstrap,IC 95 % inf.,IC 95 % sup.,Réplicas > 0 (%)
+Pasivo / patrimonio,-0.446,0.513,0.908,-2.471,1.122,27.2
+ln(precio del cobre),7.556,1.208,1.475,5.075,10.873,100.0
+ln(activos),-3.8,0.673,1.405,-7.002,-1.624,0.0
+Tipo de cambio,-0.338,1.374,1.619,-3.583,2.832,47.4

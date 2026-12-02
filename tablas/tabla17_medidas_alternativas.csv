@@ -1,0 +1,34 @@
+,(1) Base,(2) Deuda financiera,(3) Ambas medidas,(4) ROE saldos promedio,(5) Cobre en diferencias,(6) Cobre cíclico,(7) Rezagos del cobre,(8) Primeras diferencias
+Pasivo / patrimonio,-0.446,,0.534,-0.471,-0.673,0.027,-0.309,
+Pasivo / patrimonio ,(0.513),,(0.887),(0.559),(0.446),(0.464),(0.469),
+ln(precio del cobre),7.556***,6.695***,6.504***,7.417***,,,19.184***,
+ln(precio del cobre) ,(1.208),(1.159),(1.218),(1.262),,,(2.177),
+ln(activos),-3.800***,-3.586***,-3.579***,-3.845***,0.153,0.378,-2.176***,
+ln(activos) ,(0.673),(0.653),(0.646),(0.705),(0.673),(0.750),(0.812),
+Tipo de cambio,-0.338,-0.296,-0.471,-0.329,,-2.615**,-1.673,
+Tipo de cambio ,(1.374),(1.343),(1.364),(1.442),,(1.158),(1.104),
+Deuda financiera / patrimonio,,-3.846***,-4.802**,,,,,
+Deuda financiera / patrimonio ,,(1.249),(2.195),,,,,
+Δ ln(cobre),,,,,13.284***,,,13.689***
+Δ ln(cobre) ,,,,,(4.707),,,(1.270)
+Δ tipo de cambio,,,,,-15.083***,,,4.986
+Δ tipo de cambio ,,,,,(5.714),,,(3.708)
+Cobre cíclico,,,,,,11.330***,,
+Cobre cíclico ,,,,,,(1.837),,
+ln(cobre) (t-1),,,,,,,-8.892***,
+ln(cobre) (t-1) ,,,,,,,(3.162),
+ln(cobre) (t-2),,,,,,,-0.364,
+ln(cobre) (t-2) ,,,,,,,(3.764),
+ln(cobre) (t-3),,,,,,,1.928,
+ln(cobre) (t-3) ,,,,,,,(2.719),
+ln(cobre) (t-4),,,,,,,-6.813**,
+ln(cobre) (t-4) ,,,,,,,(2.933),
+Δ pasivo / patrimonio,,,,,,,,0.179
+Δ pasivo / patrimonio ,,,,,,,,(0.795)
+Δ ln(activos),,,,,,,,6.407*
+Δ ln(activos) ,,,,,,,,(3.370)
+Observaciones,1457,1457,1457,1424,1445,1246,1408,1437
+Empresas,17,17,17,17,17,17,17,17
+R2 within,0.127,0.142,0.144,0.119,0.088,0.196,0.183,
+R2,,,,,,,,0.062
+Cobre: efecto de largo plazo (t a t-4),,,,,,,5.044*** (1.251),

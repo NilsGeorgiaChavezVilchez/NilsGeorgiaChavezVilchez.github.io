@@ -1,0 +1,6 @@
+Variable,Coeficiente,DE intra-empresa,Efecto de 1 DE intra (p.p.),Respecto del ROE medio (%),Beta estandarizado intra,Beta estandarizado total,p
+Pasivo / patrimonio,-0.4463,0.847,-0.378,-7.2203,-0.0463,-0.0535,0.3843
+ln(precio del cobre),7.5561,0.5572,4.2105,80.4251,0.5159,0.4682,0.0
+ln(activos),-3.7998,0.8498,-3.2291,-61.6801,-0.3957,-0.6889,0.0
+Tipo de cambio,-0.3376,0.3444,-0.1163,-2.2212,-0.0142,-0.013,0.8059
+Cobre +10 %,7.5561,,0.7202,13.7561,,,0.0

@@ -1,0 +1,4 @@
+Prueba,Estadístico,p,Conclusión
+F de efectos de empresa (MCO agrupado vs EF),32.2815,0.0,Usar EF
+Breusch-Pagan LM (MCO agrupado vs EA),2479.6096,0.0,Usar EA antes que MCO
+Hausman (EF vs EA),37.9104,0.0,Usar EF

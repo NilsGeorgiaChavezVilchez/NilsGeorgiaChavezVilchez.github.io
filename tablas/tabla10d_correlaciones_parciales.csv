@@ -1,0 +1,5 @@
+Variable,Correlación simple intra-empresa,Correlación parcial intra-empresa,t,p
+Pasivo / patrimonio,-0.0752,-0.0485,-1.8403,0.0659
+ln(precio del cobre),0.2247,0.3334,13.4013,0.0
+ln(activos),-0.0143,-0.2678,-10.5318,0.0
+Tipo de cambio,-0.1195,-0.0144,-0.5446,0.5861

@@ -1,0 +1,6 @@
+Componente,"Shapley: Cov(C,ΔROE)/Var(ΔROE) (%)",IC 95 % inf. (empresas),IC 95 % sup. (empresas),IC 95 % inf. (trimestres),IC 95 % sup. (trimestres),Shapley: contribución absoluta (%),Shapley sin 1 % extremo de ΔROE (%),Shapley intra-empresa (%),"Varianza de ln(ROE), solo ROE > 0 (%)",Varianza de ln(ROE) intra-empresa (%)
+Margen neto,89.48,73.95,107.21,75.72,99.87,62.22,86.05,89.57,66.64,78.86
+Rotación,5.25,-4.85,13.96,-3.77,16.13,25.67,10.68,5.25,26.93,19.45
+Multiplicador,5.27,-4.78,13.59,0.63,11.63,12.11,3.26,5.18,6.43,1.69
+Suma,100.0,,,,,100.0,99.99,100.0,100.0,100.0
+Observaciones,1409.0,,,,,1409.0,1379.0,1409.0,1171.0,1171.0

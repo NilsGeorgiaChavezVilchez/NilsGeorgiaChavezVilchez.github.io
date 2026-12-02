@@ -1,0 +1,3 @@
+Hipótesis nula,χ² de Wald,gl,p,Suma de coeficientes,EE de la suma,N,Conclusión
+Pasivo/patrimonio → ROE: sin precedencia,5.5426,4,0.236,1.0709,0.4562,1377,Sin precedencia
+ROE → Pasivo/patrimonio: sin precedencia,24.572,4,0.0001,-0.0093,0.0027,1377,Hay precedencia predictiva

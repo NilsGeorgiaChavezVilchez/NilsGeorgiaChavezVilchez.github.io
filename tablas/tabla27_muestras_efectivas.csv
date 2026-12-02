@@ -1,0 +1,20 @@
+Análisis,Observaciones,Empresas,Periodo,Criterio de inclusión
+Base procesada completa,1489,17,2000T1–2025T4,Todas las filas empresa-trimestre de la SMV
+Regresión base (Modelos 1 y 2),1457,17,2000T1–2025T4,"ROE, pasivo/patrimonio, cobre, oro, activos y tipo de cambio no faltantes (patrimonio > 0, activos > 0)"
+DuPont de cinco factores (descriptivo),1169,17,2000T1–2025T4,"EBT > 0, EBIT > 0, ingresos > 0 y patrimonio > 0"
+Contribuciones de Shapley (H3),1409,17,2000T2–2025T4,Dos trimestres consecutivos con patrimonio > 0 e ingresos > 0 (incluye pérdidas)
+Varianza de ln(ROE) en niveles (complementaria),1171,17,2000T1–2025T4,ROE > 0 y margen > 0 (excluye pérdidas)
+Correlaciones con el retorno bursátil,652,9,2000T2–2025T4,Empresas con acción en Yahoo Finance (9) y ROE definido
+"Complemento de H4 (pasivo, patrimonio y deuda financiera)",1294,17,2001T2–2025T4,Patrimonio > 0 y pasivo > 0 en trimestres consecutivos; cuatro rezagos
+Precedencia de Granger (H4),1377,17,2001T1–2025T4,Cuatro trimestres previos consecutivos con ROE y pasivo/patrimonio definidos
+Canales DuPont: margen neto,1431,17,,Variables del modelo no faltantes
+Canales DuPont: multiplicador,1457,17,,Variables del modelo no faltantes
+Deuda financiera / patrimonio,1457,17,,Variables del modelo no faltantes
+ROE con saldos promedio,1424,17,,Variables del modelo no faltantes
+Cobre cíclico,1246,17,,Variables del modelo no faltantes
+Rezagos distribuidos del cobre,1408,17,,Variables del modelo no faltantes
+Heterogeneidad por metal,1457,17,,Variables del modelo no faltantes
+EF-VI (A): instrumentos t-2 y t-3,1398,,,Rezagos t-2 y t-3 consecutivos
+EF-VI (B): instrumentos t-3 y t-4,1379,,,Rezagos t-3 y t-4 consecutivos
+Anderson-Hsiao,1417,,,Diferencias y rezago t-2 consecutivos
+Validación de Monte Carlo (calibración 2000T1–2021T4),1262,17,2000T1–2021T4,Muestra base hasta 2021T4; evaluación fuera de muestra 2022T1–2025T4

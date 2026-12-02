@@ -1,0 +1,25 @@
+,"EF (MCO, D-K)",EF-VI (A): t-2 y t-3,EF-VI (B): t-3 y t-4,Anderson-Hsiao
+Pasivo / patrimonio,-0.446,1.920*,2.490**,
+Pasivo / patrimonio ,(0.513),(1.150),(1.054),
+ln(precio del cobre),7.556***,7.775***,7.795***,
+ln(precio del cobre) ,(1.208),(1.610),(1.712),
+ln(activos),-3.800***,-4.312***,-4.426***,
+ln(activos) ,(0.673),(1.282),(1.299),
+Tipo de cambio,-0.338,-1.125,-1.411,
+Tipo de cambio ,(1.374),(1.462),(1.526),
+Δ ROE (t-1),,,,0.313***
+Δ ROE (t-1) ,,,,(0.062)
+Δ pasivo / patrimonio,,,,0.744
+Δ pasivo / patrimonio ,,,,(2.397)
+Δ ln(cobre),,,,11.626***
+Δ ln(cobre) ,,,,(1.686)
+Δ ln(activos),,,,4.587
+Δ ln(activos) ,,,,(4.352)
+Δ tipo de cambio,,,,6.118**
+Δ tipo de cambio ,,,,(2.482)
+Observaciones,1457,1398,1379,1417
+Errores estándar,D-K,Cluster,Cluster,Cluster
+F parcial de la primera etapa,,200.99,123.42,56.26 / 7.17
+Wu-Hausman (p),,54.75 (< .001),47.19 (< .001),
+Sargan (p),,7.43 (.006),12.56 (< .001),
+Validez de los instrumentos,,Rechazada (Sargan),Rechazada (Sargan),Exactamente identificado

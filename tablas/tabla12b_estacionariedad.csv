@@ -1,0 +1,25 @@
+Variable,Transformación,Prueba,Estadístico,p,Conclusión
+ROE,Niveles,Fisher-ADF de panel (16 empresas),144.415,3.177898729063782e-16,Se rechaza la raíz unitaria
+ROE,Primeras diferencias,Fisher-ADF de panel (16 empresas),722.071,2.9470900500560366e-131,Se rechaza la raíz unitaria
+Pasivo / patrimonio,Niveles,Fisher-ADF de panel (16 empresas),41.053,0.13108486399236863,No se rechaza la raíz unitaria
+Pasivo / patrimonio,Primeras diferencias,Fisher-ADF de panel (16 empresas),578.265,1.7960249471877242e-101,Se rechaza la raíz unitaria
+Deuda financiera / patrimonio,Niveles,Fisher-ADF de panel (16 empresas),71.395,7.824584816120713e-05,Se rechaza la raíz unitaria
+Deuda financiera / patrimonio,Primeras diferencias,Fisher-ADF de panel (16 empresas),510.521,1.4327098381127637e-87,Se rechaza la raíz unitaria
+ln(activos),Niveles,Fisher-ADF de panel (16 empresas),96.051,2.5442025749481822e-08,Se rechaza la raíz unitaria
+ln(activos),Primeras diferencias,Fisher-ADF de panel (16 empresas),546.108,7.342912231050864e-95,Se rechaza la raíz unitaria
+ln(cobre),Niveles,ADF (104 trimestres),-1.55,0.5084770398180288,No se rechaza la raíz unitaria
+ln(cobre),Primeras diferencias,ADF (103 trimestres),-7.616,2.189794140412685e-11,Se rechaza la raíz unitaria
+ln(oro),Niveles,ADF (104 trimestres),-0.16,0.9431170860984887,No se rechaza la raíz unitaria
+ln(oro),Primeras diferencias,ADF (103 trimestres),-7.122,3.704943392314119e-10,Se rechaza la raíz unitaria
+Tipo de cambio,Niveles,ADF (104 trimestres),-1.238,0.6570676764276734,No se rechaza la raíz unitaria
+Tipo de cambio,Primeras diferencias,ADF (103 trimestres),-7.22,2.1204693514624065e-10,Se rechaza la raíz unitaria
+Cobre cíclico,Niveles,ADF (88 trimestres),-2.141,0.22825087542372408,No se rechaza la raíz unitaria
+Cobre cíclico,Primeras diferencias,ADF (87 trimestres),-7.185,2.588519812906195e-10,Se rechaza la raíz unitaria
+ROE,Niveles,CIPS de Pesaran (16 empresas; valor crítico 5 % = -2.19),-3.957,0.002,Se rechaza la raíz unitaria
+ROE,Primeras diferencias,CIPS de Pesaran (16 empresas; valor crítico 5 % = -2.24),-6.035,0.002,Se rechaza la raíz unitaria
+Pasivo / patrimonio,Niveles,CIPS de Pesaran (16 empresas; valor crítico 5 % = -2.17),-2.668,0.002,Se rechaza la raíz unitaria
+Pasivo / patrimonio,Primeras diferencias,CIPS de Pesaran (16 empresas; valor crítico 5 % = -2.21),-5.415,0.002,Se rechaza la raíz unitaria
+Deuda financiera / patrimonio,Niveles,CIPS de Pesaran (16 empresas; valor crítico 5 % = -2.19),-2.389,0.008,Se rechaza la raíz unitaria
+Deuda financiera / patrimonio,Primeras diferencias,CIPS de Pesaran (16 empresas; valor crítico 5 % = -2.22),-5.449,0.002,Se rechaza la raíz unitaria
+ln(activos),Niveles,CIPS de Pesaran (16 empresas; valor crítico 5 % = -2.23),-2.287,0.036,Se rechaza la raíz unitaria
+ln(activos),Primeras diferencias,CIPS de Pesaran (16 empresas; valor crítico 5 % = -2.20),-5.748,0.002,Se rechaza la raíz unitaria

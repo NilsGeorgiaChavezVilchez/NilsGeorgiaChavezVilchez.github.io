@@ -1,0 +1,4 @@
+Fuente,Vía,Variables,Endpoint o URL,Cobertura,Fecha de consulta
+SMV,Descarga programática (vía 2),Estados financieros individuales trimestrales de 17 mineras,https://www.smv.gob.pe/SIMV/Frm_InformacionFinanciera,2000T1–2025T4,25 y 26 de noviembre de 2026
+BCRP (BCRPData),API (vía 1),"Cobre LME (PN01652XM), oro LME (PN01654XM), tipo de cambio (PN01207PM)",https://estadisticas.bcrp.gob.pe/estadisticas/series/api/,2000-01 a 2025-12 (mensual),26 de noviembre de 2026
+Yahoo Finance (yfinance 1.8.0),API (vía 1),Precio de cierre diario de 9 acciones,https://finance.yahoo.com/,Según disponibilidad de cada acción,26 de noviembre de 2026

@@ -1,0 +1,14 @@
+Variable,Rol,Definición operacional,Unidad,Fuente,Signo esperado
+ROE,Dependiente,Utilidad neta del trimestre / patrimonio al cierre × 100,% trimestral,SMV,—
+ROA,Dependiente alternativa,Utilidad neta / activos al cierre × 100,% trimestral,SMV,—
+Margen neto,Componente DuPont 1,Utilidad neta / ingresos × 100,%,SMV,+ (cobre)
+Rotación de activos,Componente DuPont 2,Ingresos / activos,veces,SMV,+ (cobre)
+Multiplicador de capital,Componente DuPont 3,Activos / patrimonio = 1 + pasivo/patrimonio,veces,SMV,+ (deuda)
+Pasivo / patrimonio,Explicativa principal (H1),Pasivo total / patrimonio,veces,SMV,+ (H1)
+Deuda financiera / patrimonio,Explicativa complementaria,Pasivos con costo financiero / patrimonio,veces,SMV,+ / −
+ln(precio del cobre),Exógena (H2),Logaritmo del promedio trimestral del cobre LME,ln(US$/lb),BCRP (PN01652XM),+ (H2)
+ln(precio del oro),Exógena (Modelo 2),Logaritmo del promedio trimestral del oro LME,ln(US$/oz),BCRP (PN01654XM),+
+Tipo de cambio,Control macroeconómico,Promedio trimestral interbancario,S/ por US$,BCRP (PN01207PM),+ / −
+ln(activos),Control de tamaño,Logaritmo de activos en millones de US$,ln(millones US$),SMV + BCRP,+ / −
+"Carga tributaria, carga de intereses, margen operativo",DuPont de cinco factores (complementaria),"UN/EBT, EBT/EBIT, EBIT/ingresos (solo con EBT y EBIT positivos)",veces y %,SMV,—
+Retorno de la acción,Validación de mercado,Variación trimestral del precio de cierre,%,Yahoo Finance,+

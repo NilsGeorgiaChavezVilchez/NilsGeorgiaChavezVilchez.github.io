@@ -1,0 +1,11 @@
+Ancho de banda (trimestres),Variable,Coeficiente,EE Driscoll-Kraay,t,p bilateral
+0,Pasivo / patrimonio,-0.4463,0.4567,-0.9773,0.3286
+0,ln(precio del cobre),7.5561,0.767,9.8516,0.0
+2,Pasivo / patrimonio,-0.4463,0.486,-0.9183,0.3586
+2,ln(precio del cobre),7.5561,1.0437,7.2396,0.0
+4,Pasivo / patrimonio,-0.4463,0.5128,-0.8703,0.3843
+4,ln(precio del cobre),7.5561,1.2082,6.2541,0.0
+8,Pasivo / patrimonio,-0.4463,0.5298,-0.8423,0.3998
+8,ln(precio del cobre),7.5561,1.3619,5.548,0.0
+12,Pasivo / patrimonio,-0.4463,0.51,-0.875,0.3817
+12,ln(precio del cobre),7.5561,1.3905,5.4341,0.0

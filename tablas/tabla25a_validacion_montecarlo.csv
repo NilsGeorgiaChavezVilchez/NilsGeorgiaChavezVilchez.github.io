@@ -1,0 +1,8 @@
+Supuesto o prueba,Resultado,Evaluación
+"Δ ln(cobre) estacionario (ADF, H0: raíz unitaria)",p = < .001,Cumple
+"Δ ln(cobre) sin autocorrelación (Ljung-Box, 4 rezagos)",p = .023,No cumple
+Δ ln(cobre) normal (Jarque-Bera),p = < .001,No cumple (se remuestrean los incrementos históricos)
+Δ ln(cobre) sin efectos ARCH (4 rezagos),p = .817,Cumple
+Cobertura fuera de muestra del cobre 2022T1–2025T4 (banda del 90 %),100.0 %,Cumple
+Cobertura fuera de muestra del ROE medio 2022T1–2025T4 (banda del 90 %),56.2 %,No cumple
+Decisión,,Simulación no validada: no se usa para conclusiones

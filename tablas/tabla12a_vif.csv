@@ -1,0 +1,9 @@
+Modelo,Variable,VIF
+Modelo 1,Pasivo / patrimonio,1.05
+Modelo 1,ln(precio del cobre),1.31
+Modelo 1,ln(activos),1.271
+Modelo 1,Tipo de cambio,1.094
+Modelo 2,Pasivo / patrimonio,1.05
+Modelo 2,ln(precio del cobre),4.415
+Modelo 2,ln(activos),1.361
+Modelo 2,ln(precio del oro),4.811

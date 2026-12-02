@@ -1,0 +1,17 @@
+,(1) MCO agrupado,(2) EA,(3) EF M1,(4) EF M1,(5) EF M2,(6) EF M2,(7) EF dos vías
+Pasivo / patrimonio,0.446,-0.460,-0.446,-0.446,-0.080,-0.080,0.036
+Pasivo / patrimonio ,(1.219),(0.877),(0.885),(0.513),(0.821),(0.461),(0.961)
+ln(precio del cobre),3.357***,6.762***,7.556***,7.556***,12.989***,12.989***,
+ln(precio del cobre) ,(0.855),(1.147),(1.390),(1.208),(1.945),(1.502),
+ln(activos),-0.219,-3.113***,-3.800***,-3.800***,-1.368,-1.368,0.301
+ln(activos) ,(0.602),(1.010),(1.304),(0.673),(1.281),(0.908),(1.364)
+Tipo de cambio,-1.356,-0.499,-0.338,-0.338,,,
+Tipo de cambio ,(1.418),(1.546),(1.555),(1.374),,,
+ln(precio del oro),,,,,-7.828***,-7.828***,
+ln(precio del oro) ,,,,,(1.417),(2.248),
+Observaciones,1457,1457,1457,1457,1457,1457,1457
+R2 within,,,0.127,0.127,0.184,0.184,-0.002
+R2,0.048,0.114,,,,,
+Efectos,Ninguno,Aleatorios,Empresa,Empresa,Empresa,Empresa,Empresa y trimestre
+Errores estándar,Cluster,Cluster,Cluster,D-K,Cluster,D-K,Cluster
+Empresas,17,17,17,17,17,17,17

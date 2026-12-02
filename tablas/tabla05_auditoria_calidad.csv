@@ -1,0 +1,19 @@
+Comprobación,Resultado
+Observaciones empresa-trimestre,1489
+Empresas,17
+Trimestres (2000T1–2025T4),104
+"Filas duplicadas (empresa, año, trimestre)",0
+Identidad contable activos = pasivos + patrimonio: desvío máximo (%),0
+Identidad DuPont con razones originales: error máximo (p.p.),0.0014
+Filas en que la winsorización cambia el ROE (solo variable dependiente),30
+Filas con patrimonio negativo (ROE y multiplicador no definidos),31
+Filas con activos en cero (inconsistencia de la fuente),1
+Filas con ingresos nulos o negativos (margen no definido),28
+Estados presentados en US$ / en soles,748 / 741
+Cambios de moneda de presentación dentro de una empresa,14
+Ingresos: trimestres cuya suma coincide con el acumulado (%),91.8
+Utilidad neta: trimestres cuya suma coincide con el acumulado (%),88
+Trimestres con valor 'Específico' igual al 'Acumulado' (posible acumulado mal cargado),1
+ROE atípico (fuera de 3 RIC; se conserva y se prueba sin él),42
+Deuda financiera mayor que el pasivo total,0
+Observaciones utilizables en la regresión base,1457
